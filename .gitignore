@@ -1,7 +1,18 @@
-lab*/parent
-lab*/child1
-lab*/child2
-lab*/a.out
-lab*/build/
+# Build files
+cmake-build-*/
+build/
+cmake-build-*/
+
+# CLion
+.idea/
+
+# Compiled files
 *.o
+*.a
+*.so
+*.exe
 *.out
+
+# OS files
+.DS_Store
+Thumbs.db
